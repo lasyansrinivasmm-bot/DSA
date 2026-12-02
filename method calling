@@ -1,0 +1,11 @@
+public class Main{
+static void name (String pp){
+System.out.println(pp + "Fruit");
+}
+public static void main(String [] args){
+for (int i=0;i<=1;i++){
+name("apple ");
+name("Banana ");
+}
+}
+}
